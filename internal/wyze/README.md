@@ -109,7 +109,7 @@ Two-way audio (intercom) is supported automatically. When a consumer sends audio
 | Wyze Cam v3                 | WYZE_CAKP2JFUS | 4.36.14.3497 | TUTK     | TransCode  | h264, pcm  |
 | Wyze Cam v2                 | WYZEC1-JZ      | 4.9.9.3006   | TUTK     | TransCode  | h264, pcmu |
 | Wyze Cam v1                 |                |              | TUTK     |            |            |
-| Wyze Cam Pan v4             |                |              | Gwell*   |            |            |
+| Wyze Cam Pan v4             | HL_PAN4        |              | Lake***  | WebRTC     | h265, pcmu |
 | Wyze Cam Pan v3             |                |              | TUTK     |            |            |
 | Wyze Cam Pan v2             |                |              | TUTK     |            |            |
 | Wyze Cam Pan v1             |                |              | TUTK     |            |            |
@@ -135,3 +135,5 @@ Two-way audio (intercom) is supported automatically. When a consumer sends audio
 _* Gwell based protocols are not yet supported._
 
 _** Via its base station (WVODB1, firmware 4.16.4.545)._
+
+_*** Through Wyze's and Agora's servers. Only as a package so far (`wyze.NewLakeProducer`), not as a stream source. Tested with a simulated camera, not with a real one._

@@ -70,6 +70,10 @@ type Camera struct {
 	ParentMAC string `json:"parent_mac,omitempty"`
 	ParentENR string `json:"parent_enr,omitempty"`
 
+	// Providers are the ways to connect that Wyze lists for the camera, such as
+	// ProviderLake. GetCameraList doesn't set them: see Cloud.Providers.
+	Providers []string `json:"providers,omitempty"`
+
 	// Raw is everything Wyze lists about the camera, keys included. What there is
 	// depends on the model, for example the battery level in device_params.
 	Raw json.RawMessage `json:"-"`
